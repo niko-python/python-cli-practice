@@ -1,5 +1,5 @@
 # python-cli-practice
-## programs
+## practice
 - Todo app
 - Number Guess Game
 - Calculator
